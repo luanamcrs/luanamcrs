@@ -1,4 +1,4 @@
-# 👩‍💻 Luana Monteiro
+# 👩🏻‍💻 Luana Monteiro
 
 Estudante de Tecnologia em Informática para Negócios com foco em desenvolvimento backend. Tenho formação técnica em Informática e interesse em desenvolvimento de sistemas, programação e resolução de problemas utilizando tecnologia.
 
