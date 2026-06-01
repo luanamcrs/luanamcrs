@@ -1,68 +1,88 @@
 # 👩🏻‍💻 Luana Monteiro
 
-Estudante de Tecnologia em Informática para Negócios com foco em desenvolvimento backend. Tenho formação técnica em Informática e interesse em desenvolvimento de sistemas, programação e resolução de problemas utilizando tecnologia.
+Estudante de Tecnologia em Informática para Negócios na FATEC São Bernardo do Campo e Técnica em Informática pelo SENAC.
 
-Atualmente busco oportunidades para aplicar e desenvolver minhas habilidades em programação, construção de sistemas e soluções tecnológicas.
+Tenho interesse em Dados, Analytics, Automação de Processos e Inteligência Artificial, utilizando tecnologia para transformar informações em insights e apoiar a tomada de decisão.
 
----
-
-## 🎓 Formação Acadêmica
-
-**Tecnologia em Informática para Negócios**
-FATEC São Bernardo do Campo
-Cursando
-
-Curso superior de tecnologia voltado à integração entre tecnologia da informação e processos de negócio, abrangendo lógica de programação, desenvolvimento de sistemas, análise de dados e fundamentos de computação aplicados ao ambiente corporativo.
-
-**Técnico em Informática**
-SENAC São Bernardo do Campo
-Concluído
-
-Formação técnica com foco em programação, desenvolvimento de software, lógica de programação, banco de dados e fundamentos de tecnologia da informação.
+Atualmente desenvolvo conhecimentos em Python, SQL, análise de dados e automação, buscando oportunidades para aplicar soluções orientadas por dados em ambientes corporativos.
 
 ---
 
-## 💻 Áreas de Interesse
+## 🚀 Sobre Mim
 
-* Desenvolvimento Backend
-* Programação
-* Estruturas de Dados
-* Desenvolvimento de Sistemas
-* Solução de Problemas com Tecnologia
+📊 Interesse em Dados e Analytics
+
+🤖 Entusiasta de Inteligência Artificial e Automação
+
+🐍 Desenvolvimento de soluções com Python
+
+🗄️ Manipulação e consulta de dados com SQL
+
+📈 Análise de indicadores e processos de negócio
+
+🌱 Aprendizado contínuo em Dados, IA e Tecnologia
 
 ---
 
-## 🛠 Linguagens
+## 🎓 Formação
 
-### Backend
+### Tecnologia em Informática para Negócios
+**FATEC São Bernardo do Campo**
+
+Curso superior voltado à integração entre tecnologia, dados e processos de negócio, abrangendo programação, banco de dados, análise de sistemas e suporte à tomada de decisão.
+
+**Previsão de conclusão:** Dezembro/2027
+
+### Técnico em Informática
+**SENAC São Bernardo do Campo**
+
+Formação técnica em desenvolvimento de software, banco de dados, lógica de programação e fundamentos de tecnologia da informação.
+
+---
+
+## 🛠️ Tecnologias
+
+### Dados & Analytics
+
 - Python
-- Java
-- C++
+- SQL
+- Excel
+- Análise de Dados
+- ETL (Fundamentos)
+- Modelagem de Dados
+- Indicadores (KPIs)
 
-### Conhecimentos em Web
-- JavaScript
-- HTML
-- CSS
+### Desenvolvimento
+
+- Java
+- Spring Boot
+- FastAPI
+- APIs REST
+- JSON
+
+### Ferramentas
+
+- Git
+- GitHub
+- H2 Database
 
 ---
 
-## 📂 Projetos
+## 📚 Atualmente Estudando
 
-Neste perfil compartilho projetos acadêmicos e pessoais voltados ao desenvolvimento de software, lógica de programação e construção de aplicações backend.
-
-Os projetos incluem:
-
-* Sistemas desenvolvidos em Python
-* Aplicações orientadas a objetos em Java
-* Implementações de estruturas de dados em C++
-* Projetos voltados à prática de lógica e resolução de problemas
+- Python para Dados
+- SQL Avançado
+- Power BI
+- Automação de Processos
+- Inteligência Artificial Generativa
+- Engenharia de Dados (Fundamentos)
 
 ---
 
 ## 📫 Contato
 
-LinkedIn
-https://www.linkedin.com/in/luana-monteiro-818588214/
+💼 LinkedIn  
+www.linkedin.com/in/luana-monteiro-818588214
 
-GitHub
-https://github.com/luanamcrs
+💻 GitHub  
+github.com/luanamcrs
